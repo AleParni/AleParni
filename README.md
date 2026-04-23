@@ -25,4 +25,3 @@ Bienvenido a mi espacio de recursos educativos. Aquí encontrarás la organizaci
 
 ---
 
-> *“La educación es el encendido de una llama, no el llenado de un recipiente.”*
